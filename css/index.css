@@ -751,8 +751,6 @@ nav {
 
 
 
-
-
 /* static section start */
 
 .cinematic-parallax-section {
@@ -774,7 +772,7 @@ nav {
     position: absolute;
     inset: 0;
 
-    background-image: url('../img/static-img.jpg');
+    background-image: url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1920&q=85');
 
     background-size: cover;
     background-position: center;
@@ -799,8 +797,6 @@ nav {
 }
 
 /* static section End */
-
-
 
 
 
